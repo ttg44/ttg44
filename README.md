@@ -1,112 +1,44 @@
-## The Table. [UK]
 
-### Document Repository: Archives
----
-### About
----
+# The Table.
 
-TT group. [UK] is an independent multidisciplinary research and publishing organisation examining the complex systems shaping technology, politics, communications, and society.
+## TT group. [UK]
 
-Through strategic research, long-form publications, and evidence-based analysis, TT group. [UK] investigates emerging trends, evaluates systemic change, develops frameworks for understanding complex systems, and presents research findings, strategic assessments, and policy recommendations intended to support informed discussion, institutional improvement, and improved decision-making.
+### Research, Strategic Analysis & Policy
 
-TT group. [UK] provides rigorous analysis, alternative perspectives, and structured research frameworks that examine complex issues while proposing potential approaches to technological, political, and societal challenges.
+The Table. [UK] is a multidisciplinary research and strategic analysis group operating within Pollen: Signals & Telemetry (PST).
 
----
+The group investigates the structures, organisations and systems through which technological, political, economic and communications environments are organised, governed and transformed. Its research considers the distribution of power, the formation of authority, the organisation of information and the wider consequences of technological and societal change.
 
 ### Research Domains
 
-Research undertaken by TT group. [UK] examines interconnected systems across:
+Research is organised across four interconnected areas:
 
-#### Technology and Digital Systems
+**Technology and Digital Systems**
 
-- Emerging technologies
-- Artificial intelligence
-- Computing evolution
-- Digital infrastructure
-- Technological disruption
-- Cybersecurity and digital resilience
-- Systemic technological risk
+Artificial intelligence, computational systems, digital infrastructure, technological development, cybersecurity, digital governance and the political economy of emerging technologies.
 
-#### Politics, Governance, and Society
+**Politics, Governance and Institutional Power**
 
-- Political systems
-- Governance structures
-- Public policy
-- Institutional resilience
-- Societal change
-- Geopolitical transformation
-- Long-term strategic trends
+Political systems, statecraft, regulatory frameworks, public administration, geopolitical relations, governance structures, institutional accountability and the distribution of political power.
 
-#### Communications and Information Systems
+**Communications and Information Systems**
 
-- Media ecosystems
-- Information networks
-- Public communication
-- Narrative formation
-- Behavioural influence
-- Digital communication systems
+Media institutions, information networks, public discourse, narrative formation, information asymmetries, behavioural influence and the political organisation of communication.
 
----
+**Societal and Systemic Change**
+
+Social organisation, structural inequalities, institutional transformation, competing ideological frameworks and the interaction between technological, economic and political systems.
 
 ### Publications
 
-TT group. [UK] produces:
+Research and publishing activities encompass original research papers, white papers, strategic assessments, policy briefings, analytical frameworks and long-form investigative studies.
 
-- White papers
-- Strategic reports
-- Policy briefs
-- Research notes
-- Long-form investigative studies
-- Parliamentary briefings
-- Policy submissions
-- Institutional reports
-- Downloadable research documents
+The group's publications establish evidential foundations for examining complex questions, interrogating prevailing assumptions and developing analytical approaches to issues of technological, political and societal significance.
 
 ---
 
-### Research Activities
+### Affiliation
 
-Research activities may include:
+The Table. [UK] operates within Pollen: Signals & Telemetry (PST).
 
-- Scholarly analysis
-- Open research publications
-- Literature reviews
-- Research archives
-- Reproducible methodologies
-- Academic engagement
-- Conference participation
-- Research collaboration
-
----
-
-### Repository
-
-The Repository provides an indexed collection of research papers, publications, analytical frameworks, supporting materials, and documentation.
-
-It serves as a structured record of research development and publication history, preserving key materials that support ongoing investigation and analysis.
-
----
-
-### Research Principles
-
-TT group. [UK] prioritises:
-
-- Research quality
-- Methodological transparency
-- Long-term accessibility
-- Evidence-based analysis
-- Open documentation where appropriate
-
-The organisation focuses on developing frameworks that improve understanding of technological, political, communications, and societal change.
-
----
-
-### Copyright
-
-© 2026 Communications Strategy Centre UK (CSC). All rights reserved.
-
-The Table. [UK] operates as an independent research and publishing identity associated with Communications Strategy Centre UK (CSC).
-
-All original research papers, publications, analytical frameworks, written materials, and associated intellectual property contained within this repository remain the property of Communications Strategy Centre UK (CSC).
-
-This repository is maintained as a public record of research development, publication history, and associated research materials.
+The Table maintains a continuing research and publishing programme, contributing independent analysis to academic, governmental, institutional and public discourse.
