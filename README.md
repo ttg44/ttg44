@@ -1,15 +1,11 @@
 
-# The Table.
+## The Table.
 
-## TT group. [UK]
+#### Research, Strategic Analysis & Policy
 
-### Research, Strategic Analysis & Policy
+The Table. investigates the structures, organisations and systems through which technological, political, economic and communications environments are organised, governed and transformed. Its research considers the distribution of power, the formation of authority, the organisation of information and the wider consequences of technological and societal change.
 
-The Table. [UK] is a multidisciplinary research and strategic analysis group operating within Pollen: Signals & Telemetry (PST).
-
-The group investigates the structures, organisations and systems through which technological, political, economic and communications environments are organised, governed and transformed. Its research considers the distribution of power, the formation of authority, the organisation of information and the wider consequences of technological and societal change.
-
-### Research Domains
+#### Research Domains
 
 Research is organised across four interconnected areas:
 
@@ -29,7 +25,7 @@ Media institutions, information networks, public discourse, narrative formation,
 
 Social organisation, structural inequalities, institutional transformation, competing ideological frameworks and the interaction between technological, economic and political systems.
 
-### Publications
+#### Publications
 
 Research and publishing activities encompass original research papers, white papers, strategic assessments, policy briefings, analytical frameworks and long-form investigative studies.
 
@@ -37,7 +33,7 @@ The group's publications establish evidential foundations for examining complex 
 
 ---
 
-### Affiliation
+#### Affiliation
 
 The Table. [UK] operates within Pollen: Signals & Telemetry (PST).
 
