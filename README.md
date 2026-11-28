@@ -5,6 +5,8 @@
 
 The Table. investigates the structures, organisations and systems through which technological, political, economic and communications environments are organised, governed and transformed. Its research considers the distribution of power, the formation of authority, the organisation of information and the wider consequences of technological and societal change.
 
+---
+
 Research is organised across four interconnected areas:
 
 **Technology and Digital Systems**
